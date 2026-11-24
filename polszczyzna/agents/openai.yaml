@@ -1,0 +1,7 @@
+interface:
+  display_name: "Polszczyzna"
+  short_description: "Poprawna i naturalna polszczyzna w każdej odpowiedzi"
+  default_prompt: "Użyj $polszczyzna, aby sprawdzić lub poprawić polski tekst zgodnie z moim poleceniem."
+
+policy:
+  allow_implicit_invocation: true
