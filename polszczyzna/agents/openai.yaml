@@ -1,6 +1,6 @@
 interface:
   display_name: "Polszczyzna"
-  short_description: "Poprawna i naturalna polszczyzna w każdej odpowiedzi"
+  short_description: "Pisanie, korekta i ocena polskich tekstów"
   default_prompt: "Użyj $polszczyzna, aby sprawdzić lub poprawić polski tekst zgodnie z moim poleceniem."
 
 policy:

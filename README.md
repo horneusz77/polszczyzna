@@ -34,7 +34,7 @@ Możesz też pobrać repozytorium jako ZIP i je rozpakować. Skopiuj wewnętrzny
 | Wkleić wynik bez komentarzy | `$polszczyzna Popraw interpunkcję w poniższym tekście. Zwróć tylko tekst.` |
 | Sprawdzić przekład z oryginałem | `$polszczyzna Porównaj polski przekład z załączonym oryginałem. Sprawdź, kto wykonuje czynność i jak pewny jest autor swojego wniosku.` |
 
-Skill dopuszcza też automatyczne użycie przy odpowiedziach po polsku. Zakres możesz zawęzić w instrukcjach swojego projektu. Reguły redakcji obejmują ochronę cytatów, nazw, kodu i znaczników czasu w napisach. Przy spornej kwestii językowej wskazują, jak dobrać źródło i jak sformułować zapytanie bez ujawniania prywatnego tekstu.
+Wersja 1.0.14 służy wyłącznie do zleconego pisania, korekty, redakcji, przeglądu językowego lub oceny polszczyzny przekładu. Nie uruchamia się przy każdej odpowiedzi po polsku. Reguły redakcji obejmują ochronę cytatów, nazw, kodu i znaczników czasu w napisach. Przy spornej kwestii językowej wskazują, jak dobrać źródło i jak sformułować zapytanie bez ujawniania prywatnego tekstu.
 
 ## Licencja i autorzy
 

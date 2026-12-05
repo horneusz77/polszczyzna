@@ -1,6 +1,6 @@
 # Redakcja polskiego tekstu
 
-Czytaj przy pisaniu konkretnego tekstu, korekcie, głębszej redakcji lub przeglądzie. Zwykła krótka odpowiedź korzysta z rdzenia SKILL.md. Ten plik jest instrukcją samodzielnego workflow; nie uruchamiaj osobno źródłowych skilli jako kolejnych filtrów.
+Czytaj przy zleconym pisaniu, korekcie, redakcji, przeglądzie językowym lub ocenie polszczyzny przekładu. Ten plik jest instrukcją samodzielnego workflow; nie uruchamiaj osobno źródłowych skilli jako kolejnych filtrów.
 
 ## Najpierw zakres
 
@@ -8,13 +8,33 @@ Przeczytaj cały materiał i polecenie. Ustal, czy chodzi o pisanie, zmianę, cz
 
 W przeglądzie wynik składa się z uwag: fragment → kategoria → uzasadnienie → propozycja. Pełny tekst po zmianach zwracaj w trybie edycji. Polecenie „sprawdź plik” jest upoważnieniem do odczytu, nie do jego nadpisania. Jeśli nie ma uwag, powiedz to krótko.
 
-W edycji zachowaj kolejność i rozmiar tekstu, dopóki nie przeszkadzają celowi. Głębsza redakcja na polecenie może zmieniać strukturę. Po niej porównaj treść z oryginałem, a nie tylko płynność zdań. W wyniku „tylko tekst” pomiń wstęp, komentarz i listę zmian. Jeśli w trybie „tylko tekst” zleconą redakcję można wykonać bez rozstrzygania niejednoznaczności oryginału, zachowaj tę niejednoznaczność w samym tekście, bez komentarzy i wariantów. Gdy wykonanie zadania wymaga rozstrzygnięcia znaczenia, zapytaj zamiast zgadywać. Poza trybem „tylko tekst” możesz także podać wyraźnie warunkowe warianty.
+W edycji zachowaj kolejność i rozmiar tekstu, dopóki nie przeszkadzają celowi. Głębsza redakcja na polecenie może zmieniać strukturę. Po niej sprawdź zgodność z oryginałem według sekcji [Ochrona treści](#ochrona-treści). W wyniku „tylko tekst” pomiń wstęp, komentarz i listę zmian. Jeśli w trybie „tylko tekst” zleconą redakcję można wykonać bez rozstrzygania niejednoznaczności oryginału, zachowaj tę niejednoznaczność w samym tekście, bez komentarzy i wariantów. Gdy wykonanie zadania wymaga rozstrzygnięcia znaczenia, zapytaj zamiast zgadywać. Poza trybem „tylko tekst” możesz także podać wyraźnie warunkowe warianty.
+
+## Instrukcja dla ucznia
+
+Nazwij wprost pierwszą czynność ucznia. Umieść warunek przy kroku, którego dotyczy. Podaj go przed czynnością, jeśli od niego zależy jej wykonanie. Zachowaj kolejność kroków i wskaż, co robi uczeń, a co nauczyciel.
+
+**Przed**
+
+> Należy przedstawić nauczycielowi rozwiązanie zapisane w zeszycie. W przypadku stwierdzenia przez nauczyciela błędu uczeń dokonuje poprawy w zeszycie i ponownie przedstawia rozwiązanie do sprawdzenia. Przepisanie rozwiązania na kartę pracy jest możliwe dopiero po potwierdzeniu przez nauczyciela jego poprawności.
+
+**Po**
+
+> 1. Pokaż nauczycielowi rozwiązanie w zeszycie.
+> 2. Jeśli nauczyciel wskaże błąd, popraw go w zeszycie i pokaż rozwiązanie nauczycielowi jeszcze raz.
+> 3. Dopiero gdy nauczyciel potwierdzi, że rozwiązanie jest poprawne, przepisz je na kartę pracy.
 
 ## Redakcja przekładu
 
+**Bloki pāḷi.** W dwujęzycznym wyniku zachowaj granice i kolejność bloków źródłowych. Redaguj polską warstwę osobno. Całe bloki pāḷi wstaw przez skopiowanie z wejścia. Zachowaj interpunkcję, znaki diakrytyczne, spacje i podział wierszy. Przed oddaniem porównaj każdy blok gotowego wyniku z odpowiadającym mu blokiem wejścia znak w znak, od początku do końca. Gdy masz narzędzie do porównania, sprawdź to programowo bez normalizacji znaków ani odstępów. W razie różnicy wstaw ponownie cały blok z wejścia i sprawdź jego zgodność.
+
 Gdy masz oryginał, porównaj z nim przekład po redakcji: sens, sprawstwo, negacje, warunki, zakres i stopień pewności oraz funkcję głosu autora. Bez oryginału poprawiaj polskie brzmienie; niepewną interpretację znaczenia pozostaw do weryfikacji zamiast rozstrzygać ją domysłem. Płynność polskiego tekstu sama nie potwierdza wierności.
 
+**Osoba i liczba.** Przy zmianie składni zachowaj osobę i liczbę ze źródła. Sprawdź też formy czasowników, w których podmiot wynika z końcówki. Pierwszej osoby liczby mnogiej używaj tylko wtedy, gdy z oryginału wynika, że dana czynność, stan lub obowiązek dotyczy mówiącego i innych osób. Gdy rozwijasz określenie w zdanie podrzędne, zachowaj ogólny zakres, jeśli źródło nie wskazuje grupy. „Sprawy pozostawione do rozstrzygnięcia” można oddać jako „sprawy, które pozostają do rozstrzygnięcia”. Wersja „sprawy, które musimy rozstrzygnąć” przypisuje tę czynność mówiącemu i innym osobom.
+
 Gdy konstrukcja języka źródłowego usztywnia polskie zdanie, odtwórz treść naturalną polską składnią, także dzieląc lub łącząc zdania. Zachowaj relacje logiczne i nacisk informacyjny. Dobieraj idiomatyczne odpowiedniki do kontekstu; zmiana szyku lub obrazu może lepiej oddawać tę samą funkcję niż dosłowność.
+
+**Odcień wypowiedzi.** Przy większej redakcji przekładu sprawdź rejestr, stopień bliskości i natężenie emocji w dialogu oraz w opisie rozmowy. Jeżeli odcień przyjęty w przekładzie ma oparcie w oryginale, zachowaj go przy zmianie słów lub składni. Do zmiany odcienia potrzebna jest wyraźna podstawa w źródle. „Podziękował serdecznie” wyraża więcej ciepła niż „uprzejmie podziękował”.
 
 Odróżniaj niezręczność tłumaczenia od cechy oryginału. Źródłowe powtórzenie, patos, urwanie, niejasność lub pozorny ogólnik mogą wyrażać stanowisko, emocję albo celowy zabieg autora. Zachowaj ich funkcję w polszczyźnie. Usuwaj pustą oprawę dodaną przez tłumacza; zakres redagowania samej wypowiedzi autora wynika z polecenia.
 
@@ -73,9 +93,19 @@ Zachowuj celowy humor, wahanie, dygresję, szorstkość i charakterystyczny rytm
 
 ## Ochrona treści
 
+Po większej redakcji, zwłaszcza po podziale, połączeniu lub przestawieniu zdań, porównaj zmieniony fragment z oryginałem twierdzenie po twierdzeniu. Dla każdego zmienionego twierdzenia zastosuj poniższe kontrole. Sprawdź, czy warunki, wyjątki i negacje nadal obejmują właściwe twierdzenia. Upewnij się, że redakcja zachowuje treść objętą zleceniem, a każde nowe twierdzenie ma podstawę w źródle lub w poleceniu. Popraw wykryte przesunięcia sensu przed oddaniem tekstu i zachowaj zlecony format odpowiedzi.
+
 Po zmianie sprawdź liczby, jednostki, daty, nazwy, negacje, porównania i relacje czasowe/przyczynowe. Przy przebudowie zdania porównaj także czas, aspekt, powinność, stopień pewności i zakres ograniczeń. Ich przesunięcie jest zmianą treści, nawet gdy poprawia płynność; wymaga oparcia w źródle albo wyraźnym zakresie zlecenia. Bez takiej podstawy zachowaj te relacje. „Sugeruje” i „dowodzi”, „może” i „będzie”, „próba” i „wdrożenie” nie są zamienne. Skrót nie może usuwać ograniczeń istotnych dla wniosku.
 
-Porównaj też wykonawców czynności i relację mówiącego z odbiorcą: kto działa, kogo dotyczy prośba i czy autor obejmuje nią siebie. Zachowaj wspólną odpowiedzialność, osobisty charakter prośby i jej siłę także po zmianie konstrukcji gramatycznej. Gdy źródło wskazuje, kto coś sprawdził lub zrobił, pozostaw tę informację wyrażoną także po skróceniu albo zmianie strony zdania. Rozróżnij neutralny wstęp od sprostowania wcześniejszego twierdzenia; funkcję sprostowania zachowaj, jeśli wynika z kontekstu. Przy braku kontekstu nie dopisuj domniemanej wcześniejszej wypowiedzi.
+**Czas i kolejność zdarzeń.** Przed większą redakcją ustal dla każdej czynności podany w źródle czas wykonania, czas trwania i miejsce w kolejności zdarzeń. Rozróżnij okres, którego dotyczą dane, od momentu ich zebrania, porównania lub omówienia. Po przestawieniu, połączeniu lub podziale zdań sprawdź, czy informacje o czasie nadal dotyczą właściwych czynności i czy relacje „przed”, „w trakcie” i „po” zachowały znaczenie. Gdy zaczynasz od wniosku, zachowaj wprost moment czynności, z której ten wniosek wynika, jeśli źródło go podaje. Jeśli źródło pozostawia czas lub kolejność nieokreślone, zachowaj tę nieokreśloność.
+
+„Zgłoszenia wpłynęły w maju. Po zamknięciu naboru komisja sprawdziła ich kompletność” można przestawić na „Po zamknięciu naboru komisja sprawdziła kompletność zgłoszeń, które wpłynęły w maju”.
+
+**Wykonawcy i role.** Przed większą redakcją przyporządkuj każdej czynności wykonawcę wskazanego w źródle. Po skróceniu, zmianie strony lub połączeniu zdań sprawdź w obie strony. Każda czynność objęta redakcją ma zachować tego samego wykonawcę, wskazanego wprost lub przez jednoznaczne odwołanie. Każda przypisana w wyniku rola, przynależność lub uprawnienie musi wynikać ze źródła. Wzmianka o wykonawcy przy innej czynności nie zachowuje tego powiązania. Gdy źródło pomija wykonawcę albo określa go ogólnie, zachowaj ten poziom szczegółowości. Z samego miejsca czynności nie wyprowadzaj przynależności wykonawcy. Rozdziel czynności, jeśli połączenie zdań przypisywałoby im wspólnego wykonawcę lub sugerowało nową rolę.
+
+Jeśli źródło mówi „Komisja oceniła wnioski. Sekretariat wysłał odpowiedzi”, wersja „Po ocenie wniosków sekretariat wysłał odpowiedzi” gubi wykonawcę oceny. Określenie „sekretariat komisji” dodaje przynależność, której źródło nie podaje.
+
+Sprawdź też relację mówiącego z odbiorcą. Ustal, kogo dotyczy prośba i czy autor obejmuje nią siebie. Zachowaj wspólną odpowiedzialność, osobisty charakter prośby i jej siłę także po zmianie konstrukcji gramatycznej. Rozróżnij neutralny wstęp od sprostowania wcześniejszego twierdzenia. Funkcję sprostowania zachowaj, jeśli wynika z kontekstu. Przy braku kontekstu nie dopisuj domniemanej wcześniejszej wypowiedzi.
 
 Przykład własny: „Wstępna próba na 12 plikach sugeruje, że metoda może skrócić pracę. Nie sprawdziliśmy jej na większym zbiorze.” Ten tekst nie wymaga zmiany; ewentualne „skrócić czas pracy” zachowuje 12 plików, wstępność, możliwość i brak większej próby. Wersja „Metoda przyspiesza pracę” traci te informacje.
 

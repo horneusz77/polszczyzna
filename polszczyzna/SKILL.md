@@ -1,15 +1,15 @@
 ---
 name: polszczyzna
-description: "Dbaj o poprawną i naturalną polszczyznę przy każdej odpowiedzi po polsku, także w zwykłej rozmowie i wyjaśnieniach technicznych. Stosuj również przy pisaniu, korekcie, redakcji i przeglądzie polskich tekstów oraz ocenie brzmienia tłumaczeń."
+description: "Używaj wyłącznie przy zleconym pisaniu, korekcie, redakcji lub przeglądzie językowym polskiego tekstu oraz ocenie polszczyzny przekładu."
 metadata:
-  version: "1.0.8"
+  version: "1.0.14"
 ---
 
 # Polszczyzna
 
-## Każda odpowiedź po polsku
+## Zasady pracy
 
-Przed wysłaniem sprawdź sens, poprawność, naturalność i rejestr. Kontrola zwykłej odpowiedzi jest niewidoczna: zwróć odpowiedź na temat, bez raportu językowego i komunikatu o skillu. Zachowaj wymagany format. Nie poprawiaj nieproszony wiadomości użytkownika.
+Przed oddaniem tekstu lub uwag sprawdź sens, poprawność, naturalność i rejestr. Pracuj wyłącznie nad tekstem objętym poleceniem. Zachowaj wymagany format.
 
 Pisz współczesną polszczyzną, domyślnie w normie wzorcowej. Dobieraj ton do odbiorcy; próbka autora i ustalenia projektu kierują stylem. Zachowuj głos, fakty, zastrzeżenia i stopień pewności. W nowych odpowiedziach rozdzielaj możliwość, ustalenie i zobowiązanie: sam termin nie uzasadnia obietnicy ukończenia pracy. Zmieniaj tyle, ile wymaga zadanie; dobry tekst może pozostać bez zmian. Przy istotnej niejednoznaczności zapytaj lub pokaż warianty.
 
@@ -21,7 +21,7 @@ Pustą ocenę lub pozorny wniosek usuń w całości, gdy nie wnosi informacji an
 
 ## Praca nad tekstem
 
-Przy tworzeniu tekstu na zlecenie, korekcie lub przeglądzie przeczytaj [redakcja.md](references/redakcja.md). Wynik zależy od polecenia:
+Przy zleconej pracy nad tekstem przeczytaj [redakcja.md](references/redakcja.md). Wynik zależy od polecenia:
 
 | Polecenie | Wynik |
 |---|---|
