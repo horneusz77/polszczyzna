@@ -11,13 +11,11 @@ Czytaj przy przeglądzie wymagającym kategorii, wątpliwości językowej, sporz
 | STYL | Uzasadniona propozycja jasności, zwięzłości lub rytmu, bez zarzutu naruszenia normy. |
 | DO WERYFIKACJI | Niepewna podstawa, brak dostępu do źródła albo sprzeczne rozstrzygnięcia. Podaj, czego nie ustalono. |
 
-Brak źródła nie dowodzi poprawności i nie daje automatycznie kategorii STYL. Oceny stylistyczne uzasadniaj efektem w danym tekście. Nie wymagaj bibliografii do każdej rutynowej korekty. Nie przypisuj przeczytania słownika, którego nie masz.
+Brak źródła nie dowodzi poprawności i nie daje automatycznie kategorii STYL. Oceny stylistyczne uzasadniaj efektem w danym tekście. Nie przypisuj przeczytania słownika, którego nie masz.
 
 ## Dobór źródła do problemu
 
-Przy interpunkcji imiesłowowych równoważników sprawdź w dokumencie RJP część II, 12.1.2.5a i uwagi A–B (s. 65): granice konstrukcji oraz jej połączenie ze spójnikiem lub zaimkiem względnym. Odrębne wtrącenia mają osobną podstawę w 12.1.2.2 (s. 64). Nie zastępuj tych rozróżnień regułą o każdym przecinku po „że”.
-
-1. Pisownia i interpunkcja: aktualne dokumenty [Rady Języka Polskiego PAN](https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/), wraz z późniejszymi zmianami. Na dzień przygotowania skilla (04.11.2026) indeks odsyła do [jednolitego dokumentu zasad](https://rjp.pan.pl/app/uploads/2026/03/Zalacznik-do-komunikatu-11-25-wersja-ostateczna-jednolita.pdf) obowiązującego od 01.01.2026. Przy przyszłej zmianie sprawdź bieżący indeks, zamiast zakładać niezmienność tego pliku.
+1. Pisownia i interpunkcja: aktualne dokumenty [Rady Języka Polskiego PAN](https://rjp.pan.pl/zasady-pisowni-i-interpunkcji-polskiej-2/), wraz z późniejszymi zmianami. Na dzień przygotowania skilla (04.11.2026) indeks odsyła do [jednolitego dokumentu zasad](https://rjp.pan.pl/app/uploads/2026/03/Zalacznik-do-komunikatu-11-25-wersja-ostateczna-jednolita.pdf) obowiązującego od 01.01.2026. Przy przyszłej zmianie sprawdź bieżący indeks, zamiast zakładać niezmienność tego pliku. Paragrafy dotyczące imiesłowów podaje redakcja.md.
 2. Znaczenie, łączliwość, odmiana i kwalifikatory: sprawdzaj konkretne hasło np. w [WSJP PAN](https://wsjp.pl/). Opis użycia lub cytat korpusowy nie jest sam w sobie nakazem normatywnym.
 3. Ocena normatywna i przypadki szczegółowe: właściwe wydawnictwa poprawnościowe oraz poradnie naukowe. Dostępne punkty wejścia wskazuje [RJP — poradnie i słowniki](https://rjp.pan.pl/poradnie-jezykowe-i-slowniki/). Zwróć uwagę na autora, datę, wydanie, kontekst i ewentualne nowsze rozstrzygnięcia. Starsze opracowanie nie rozstrzyga automatycznie pisowni po zmianie zasad.
 4. Nazwy własne, cytaty i terminy projektu: oryginalna publikacja lub oficjalna nazwa oraz dostępny słownik projektu. Wyszukiwarka i agregator cytatów pomagają znaleźć źródło, ale nie zastępują oryginału.
@@ -31,5 +29,3 @@ Rutynowe oczywiste poprawki wykonuj bez osobnego wyszukiwania każdej zasady. Sp
 Szukaj reguły, pojedynczej niesensytywnej formy albo syntetycznego przykładu o tej samej konstrukcji. Nie wysyłaj do wyszukiwarki całych niepublicznych akapitów, danych osobowych, poufnych nazw, cytatów z prywatnej korespondencji ani sekretów. Nazwa własna również może być poufna. Gdy neutralizacja odbiera sens próbie, pozostaw kwestię do wyjaśnienia lokalnie lub z użytkownikiem.
 
 Otwórz materiał i sprawdź, czy wspiera dokładnie dany werdykt. Cytuj sprawdzoną stronę/hasło; przy książce podawaj wydanie i stronę tylko, gdy masz do nich dostęp. Nie wymyślaj rozdziałów ani treści porad na podstawie cytatu z innego skilla. Przy rozbieżności przedstaw różnicę i jej wpływ na tekst zamiast potajemnie wybierać wygodniejszy werdykt.
-
-Przy ocenie „czy tekst brzmi jak AI” opisuj konkretne schematy i ich efekt; nie podawaj procentowego prawdopodobieństwa autorstwa na podstawie stylu.
